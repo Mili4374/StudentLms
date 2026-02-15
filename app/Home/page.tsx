@@ -27,7 +27,7 @@ export default function Home() {
                     <Link href="/Home" className={styles.navlist} onClick={() => toast.success("select a logo to begin the course")}>
                         Courses
                     </Link>
-                    <Link href="https://kanugurajesh.github.io" className={styles.navlist}>
+                    <Link href="https://www.digitaltrends.com/" className={styles.navlist}>
                         Blog
                     </Link>
                     <UserButton afterSignOutUrl="/">
